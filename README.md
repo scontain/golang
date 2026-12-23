@@ -34,23 +34,25 @@ We provide the following images (`simple tags`):
 
 | ghcr.io/scontain/golang Version | Tags |
 | --- | --- |
-| 1.27.5 | `1`, `1-alpine`, `1-alpine3.21`, `1-alpine3.22`, `1-alpine3.23`, `1-alpine3.24`, `1-alpine3.25`, `1.27`, `1.27-alpine`, `1.27-alpine3.23`, `1.27-alpine3.24`, `1.27-alpine3.25`, `1.27-rc`, `1.27-rc-alpine`, `1.27-rc-alpine3.23`, `1.27-rc-alpine3.24`, `1.27.5`, `1.27.5-alpine`, `1.27.5-alpine3.24`, `1.27.5-alpine3.25`, `1.27.5-trixie`, `Shared`, `Simple`, `Tag`, `alpine`, `alpine3.24`, `alpine3.25`, `latest` |
+| 1.27.5 | `1`, `1-alpine`, `1-alpine3.24`, `1-alpine3.25`, `1.27`, `1.27-alpine`, `1.27-alpine3.24`, `1.27-alpine3.25`, `1.27.5`, `1.27.5-alpine`, `1.27.5-alpine3.24`, `1.27.5-alpine3.25`, `1.27.5-bookworm`, `1.27.5-trixie`, `Shared`, `Simple`, `Tag`, `alpine`, `alpine3.24`, `alpine3.25`, `latest` |
+| 1.27.4 | `1-alpine3.23`, `1.27-alpine3.23`, `1.27.4`, `1.27.4-alpine`, `1.27.4-alpine3.23`, `1.27.4-alpine3.24`, `1.27.4-bookworm`, `1.27.4-trixie`, `alpine3.23` |
 | 1.27.3 | `1.27.3`, `1.27.3-alpine`, `1.27.3-alpine3.23`, `1.27.3-alpine3.24`, `1.27.3-bookworm`, `1.27.3-trixie` |
 | 1.27.2 | `1.27.2`, `1.27.2-alpine`, `1.27.2-alpine3.23`, `1.27.2-alpine3.24`, `1.27.2-bookworm`, `1.27.2-trixie` |
-| 1.27rc3 | `1.27rc3`, `1.27rc3-alpine`, `1.27rc3-alpine3.23`, `1.27rc3-alpine3.24`, `1.27rc3-bookworm`, `1.27rc3-trixie` |
+| 1.27rc3 | `1.27-rc`, `1.27-rc-alpine`, `1.27-rc-alpine3.23`, `1.27-rc-alpine3.24`, `1.27rc3`, `1.27rc3-alpine`, `1.27rc3-alpine3.23`, `1.27rc3-alpine3.24`, `1.27rc3-bookworm`, `1.27rc3-trixie` |
 | 1.27rc2 | `1.27rc2`, `1.27rc2-alpine`, `1.27rc2-alpine3.23`, `1.27rc2-alpine3.24`, `1.27rc2-bookworm`, `1.27rc2-trixie` |
-| 1.26.12 | `1.26`, `1.26-alpine`, `1.26-alpine3.22`, `1.26-alpine3.23`, `1.26-alpine3.24`, `1.26-alpine3.25`, `1.26.12`, `1.26.12-alpine`, `1.26.12-alpine3.24`, `1.26.12-alpine3.25`, `1.26.12-trixie` |
+| 1.26.12 | `1.26`, `1.26-alpine`, `1.26-alpine3.24`, `1.26-alpine3.25`, `1.26.12`, `1.26.12-alpine`, `1.26.12-alpine3.24`, `1.26.12-alpine3.25`, `1.26.12-bookworm`, `1.26.12-trixie` |
+| 1.26.11 | `1.26-alpine3.23`, `1.26.11`, `1.26.11-alpine`, `1.26.11-alpine3.23`, `1.26.11-alpine3.24`, `1.26.11-bookworm`, `1.26.11-trixie` |
 | 1.26.10 | `1.26.10`, `1.26.10-alpine`, `1.26.10-alpine3.23`, `1.26.10-alpine3.24`, `1.26.10-bookworm`, `1.26.10-trixie` |
 | 1.26.9 | `1.26.9`, `1.26.9-alpine`, `1.26.9-alpine3.23`, `1.26.9-alpine3.24`, `1.26.9-bookworm`, `1.26.9-trixie` |
 | 1.26.6 | `1.26.6`, `1.26.6-alpine`, `1.26.6-alpine3.23`, `1.26.6-alpine3.24`, `1.26.6-bookworm`, `1.26.6-trixie` |
 | 1.26.5 | `1.26.5`, `1.26.5-alpine`, `1.26.5-alpine3.23`, `1.26.5-alpine3.24`, `1.26.5-bookworm`, `1.26.5-trixie` |
-| 1.26.4 | `1.26.4`, `1.26.4-alpine`, `1.26.4-alpine3.22`, `1.26.4-alpine3.23`, `1.26.4-alpine3.24`, `1.26.4-bookworm`, `1.26.4-trixie` |
+| 1.26.4 | `1-alpine3.22`, `1.26-alpine3.22`, `1.26.4`, `1.26.4-alpine`, `1.26.4-alpine3.22`, `1.26.4-alpine3.23`, `1.26.4-alpine3.24`, `1.26.4-bookworm`, `1.26.4-trixie` |
 | 1.26.3 | `1.26.3`, `1.26.3-alpine`, `1.26.3-alpine3.22`, `1.26.3-alpine3.23`, `1.26.3-bookworm`, `1.26.3-trixie` |
 | 1.25.13 | `1.25`, `1.25-alpine`, `1.25-alpine3.21`, `1.25-alpine3.22`, `1.25-alpine3.23`, `1.25-alpine3.24`, `1.25.13`, `1.25.13-alpine`, `1.25.13-alpine3.23`, `1.25.13-alpine3.24`, `1.25.13-bookworm`, `1.25.13-trixie` |
 | 1.25.12 | `1.25.12`, `1.25.12-alpine`, `1.25.12-alpine3.23`, `1.25.12-alpine3.24`, `1.25.12-bookworm`, `1.25.12-trixie` |
 | 1.25.11 | `1.25.11`, `1.25.11-alpine`, `1.25.11-alpine3.22`, `1.25.11-alpine3.23`, `1.25.11-alpine3.24`, `1.25.11-bookworm`, `1.25.11-trixie` |
 | 1.25.10 | `1.25.10`, `1.25.10-alpine`, `1.25.10-alpine3.22`, `1.25.10-alpine3.23`, `1.25.10-bookworm`, `1.25.10-trixie` |
-| 1.25.4 | `1.25.4`, `1.25.4-alpine`, `1.25.4-alpine3.21`, `1.25.4-alpine3.22`, `1.25.4-bookworm`, `1.25.4-trixie` |
+| 1.25.4 | `1-alpine3.21`, `1.25.4`, `1.25.4-alpine`, `1.25.4-alpine3.21`, `1.25.4-alpine3.22`, `1.25.4-bookworm`, `1.25.4-trixie` |
 | 1.25.3 | `1.25.3`, `1.25.3-alpine`, `1.25.3-alpine3.21`, `1.25.3-alpine3.22`, `1.25.3-bookworm`, `1.25.3-trixie` |
 | 1.25.2 | `1.25.2`, `1.25.2-alpine`, `1.25.2-alpine3.21`, `1.25.2-alpine3.22`, `1.25.2-bookworm`, `1.25.2-trixie` |
 | 1.25.1 | `1.25.1`, `1.25.1-alpine`, `1.25.1-alpine3.21`, `1.25.1-alpine3.22`, `1.25.1-bookworm`, `1.25.1-trixie` |
